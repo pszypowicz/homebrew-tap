@@ -10,10 +10,11 @@ brew tap pszypowicz/tap
 
 ## Formulae
 
-| Formula         | Description                                                                |
-| --------------- | -------------------------------------------------------------------------- |
-| `afm-summarize` | Summarize stdin into one sentence with Apple's on-device Foundation Models |
-| `tmux-gestures` | tmux fork with trackpad gesture reporting (DEC 2035)                       |
+| Formula               | Description                                                                |
+| --------------------- | -------------------------------------------------------------------------- |
+| `afm-summarize`       | Summarize stdin into one sentence with Apple's on-device Foundation Models |
+| `sketchybar-personal` | SketchyBar with the macOS 27 auto-hidden menu bar click fix                |
+| `tmux-gestures`       | tmux fork with trackpad gesture reporting (DEC 2035)                       |
 
 ### afm-summarize
 
@@ -22,6 +23,15 @@ brew install pszypowicz/tap/afm-summarize
 ```
 
 Requires macOS 26 (Tahoe) or later on Apple Silicon with Apple Intelligence enabled.
+
+### sketchybar-personal
+
+```bash
+brew install pszypowicz/tap/sketchybar-personal
+brew services start sketchybar-personal
+```
+
+SketchyBar built from upstream master plus upstream PR #892, which fixes clicks on the bar while the macOS 27 auto-hidden menu bar is hidden. It stays until upstream releases that fix. Conflicts with the upstream `felixkratz/formulae/sketchybar` formula - uninstall that first. The binary is still called `sketchybar`.
 
 ### tmux-gestures
 
