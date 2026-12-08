@@ -1,6 +1,6 @@
 cask "micguard" do
-  version "1.1.2"
-  sha256 "0ae90c47b836daeca16159bcc7c03f004d00632a2fa9fc1fc6da97b4dfe4ac52"
+  version "1.2.0"
+  sha256 "e10b5f5dc32629cd7cfe516e6011a54fe1d8f15a891cc188ebb26e90ec634d13"
 
   url "https://github.com/pszypowicz/MicGuard/releases/download/v#{version}/MicGuard.zip"
   name "MicGuard"
