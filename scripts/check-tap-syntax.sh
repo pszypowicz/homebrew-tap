@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-usage() {
+usage()
+{
   cat <<'EOF'
 Run the same tap-syntax checks as CI against the working tree:
 brew style, brew readall, and brew audit (the brew test-bot
@@ -68,7 +69,8 @@ scratch="$(mktemp -d)"
 check_log="${scratch}/check.log"
 
 # shellcheck disable=SC2329  # invoked via the EXIT trap
-cleanup() {
+cleanup()
+{
   rm -f "${link}"
   rmdir "${link_dir}" 2>/dev/null || true
   rm -rf "${scratch}"
@@ -122,7 +124,8 @@ export XDG_CONFIG_HOME="${config_home}"
 
 # A Homebrew without `brew trust` does not require tap trust, so there is
 # nothing to grant.
-if brew commands --quiet | grep -qx trust
+brew_commands="$(brew commands --quiet)"
+if grep -qx trust <<<"${brew_commands}"
 then
   brew trust --tap "${tap}" >/dev/null
 fi
@@ -136,7 +139,8 @@ failed=0
 # The outcome is recorded in `failed` rather than returned, so that the caller
 # needs no `||` and `set -e` stays in force between the checks. That way one
 # commit attempt surfaces every problem instead of stopping at the first.
-run_check() {
+run_check()
+{
   local status
   set +e
   "$@" 2>&1 | tee "${check_log}"
