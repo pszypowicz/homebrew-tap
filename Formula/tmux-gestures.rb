@@ -1,9 +1,9 @@
 class TmuxGestures < Formula
   desc "Tmux fork with trackpad gesture reporting (DEC 2035)"
   homepage "https://github.com/pszypowicz/tmux"
-  url "https://github.com/pszypowicz/tmux/archive/refs/tags/v3.8-gestures.2.tar.gz"
-  version "3.8-gestures.2"
-  sha256 "00c773575129a93334478cd4f42f4446941bf8b61b330dfed7d99dac25b88dda"
+  url "https://github.com/pszypowicz/tmux/archive/refs/tags/v3.8-gestures.3.tar.gz"
+  version "3.8-gestures.3"
+  sha256 "dc9f5edd405a4d410808c781a6426a98d94a567a42eab936f0e546d930eadd9a"
   license "ISC"
 
   # Decodes gesture escape sequences emitted by the ghostty-personal
