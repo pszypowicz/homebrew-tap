@@ -1,12 +1,12 @@
 cask "aerospace-bsp" do
-  # Versioning scheme: <upstream-anchor>-bsp.<N>. <anchor> is the next upstream
-  # tag this fork is heading toward; <N> is the tap release counter, bumped on
-  # every published artifact. Homebrew compares "bsp.5 > bsp.4" correctly so
+  # Versioning scheme: <upstream-anchor>-bsp.<N>. <anchor> is the upstream
+  # release tag the fork is rebased onto; <N> is the tap release counter, bumped
+  # on every published artifact. Homebrew compares "bsp.5 > bsp.4" correctly so
   # users get upgrades on `brew upgrade`. No livecheck because fork releases
   # ship at the author's discretion - auto-tracking would silently move
   # testers onto untested binaries.
-  version "0.21.3-bsp.2"
-  sha256 "b8b3ef0c58718f06b4e50aff2ba8bef6221e8f1a86642766a89cc8767f3bd3e0"
+  version "0.22.0-bsp.1"
+  sha256 "c7d93ae73a4cc78f03d20cf5f65aae8135eb5821daef41fedd246ef05c18d303"
 
   url "https://github.com/pszypowicz/AeroSpace/releases/download/v#{version}/AeroSpace-v#{version}.zip"
   name "AeroSpace (BSP fork)"
