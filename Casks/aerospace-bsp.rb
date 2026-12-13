@@ -5,8 +5,8 @@ cask "aerospace-bsp" do
   # users get upgrades on `brew upgrade`. No livecheck because fork releases
   # ship at the author's discretion - auto-tracking would silently move
   # testers onto untested binaries.
-  version "0.22.1-bsp.2"
-  sha256 "f5efda93801a1a14d42daa6edc85d872b383286bca543635d692c566d17d35aa"
+  version "0.22.1-bsp.3"
+  sha256 "b254cd0b6a7bedd3a2a92735f6ce70183cb427121f4502565d4b477b7f74a10c"
 
   url "https://github.com/pszypowicz/AeroSpace/releases/download/v#{version}/AeroSpace-v#{version}.zip"
   name "AeroSpace (BSP fork)"
