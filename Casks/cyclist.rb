@@ -1,6 +1,6 @@
 cask "cyclist" do
-  version "1.2.0"
-  sha256 "c2a0a426d497e4faa4f76bcd5fb5498830fb859bbc40f30f2d65bf68802e19ea"
+  version "1.3.0"
+  sha256 "5db93525052608ce8e5b4719f9458c38e76845e9bb952e28ae38bb1a4583bc76"
 
   url "https://github.com/pszypowicz/cyclist/releases/download/v#{version}/Cyclist.zip"
   name "Cyclist"
