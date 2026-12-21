@@ -1,6 +1,6 @@
 cask "sequester" do
-  version "0.2.9"
-  sha256 "f4e7067b68191965ab7a54970c9336187cb5204a70beb8174d81fe6a662b8496"
+  version "1.0.0"
+  sha256 "61db4e4fb4d19692d1ff86ef63bd4b71eabf57aaebf9ed800155409045953ca7"
 
   url "https://github.com/pszypowicz/sequester/releases/download/v#{version}/Sequester.zip"
   name "Sequester"
@@ -12,7 +12,7 @@ cask "sequester" do
     strategy :github_latest
   end
 
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "Sequester.app"
   binary "#{appdir}/Sequester.app/Contents/MacOS/sequester-cli", target: "sequester"
