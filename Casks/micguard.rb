@@ -12,7 +12,6 @@ cask "micguard" do
     strategy :github_latest
   end
 
-  conflicts_with cask: "micguard@beta"
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
