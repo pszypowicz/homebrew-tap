@@ -51,7 +51,6 @@ Decodes the gesture escape sequences sent by `ghostty-personal` into keys you ca
 | `ghostty-gestures` | Ghostty terminal fork with configurable trackpad gestures (pinch, two-finger double-tap) |
 | `ghostty-personal` | Ghostty terminal fork with trackpad gestures and gesture reporting (DEC 2035)            |
 | `micguard`         | Prevents Bluetooth devices from hijacking the default macOS microphone                   |
-| `micguard@beta`    | MicGuard release candidates                                                              |
 | `optiprime`        | Terminal UI for keeping a directory of Azure DevOps repositories in sync                 |
 | `pager`            | Click-to-focus, self-clearing notifications for tmux                                     |
 | `sequester`        | Secure Enclave SSH agent                                                                 |
@@ -100,7 +99,12 @@ Ghostty fork with config-driven trackpad gestures (pinch, two-finger double-tap,
 brew install --cask micguard
 ```
 
-Release candidates ship as `micguard@beta`. It moves only when a release candidate comes out, so switch back to `micguard` once that release ships as stable. It conflicts with `micguard`, because both install `MicGuard.app`, so uninstall one before installing the other. Settings carry over between the two.
+MicGuard release candidates ship only as GitHub pre-releases, and the `micguard@beta` cask is gone. The `brew update` that brings the removal moves an existing `micguard@beta` install over to `micguard`, and settings carry over. This needs Homebrew to trust `micguard`. If it does not, trust it and migrate:
+
+```bash
+brew trust --cask pszypowicz/tap/micguard
+brew migrate --cask micguard@beta
+```
 
 `micguard` was called `mic-guard`. The `brew update` that brings the rename moves an existing install over if Homebrew trusts the new name, through `brew trust pszypowicz/tap` or per cask. If you trusted only the `mic-guard` cask, trust the new name and migrate:
 
