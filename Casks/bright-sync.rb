@@ -1,6 +1,6 @@
 cask "bright-sync" do
-  version "1.0.0"
-  sha256 "9992734528c37dbf56afd3dea7212e91aab784a27bdb08b6c33ead0060583e2a"
+  version "1.1.0"
+  sha256 "23ab814b25c7b27ab1c893e555fb323086c81839b089921d15593b0ee0b34c48"
 
   url "https://github.com/pszypowicz/BrightSync/releases/download/v#{version}/BrightSync-#{version}.zip"
   name "BrightSync"
