@@ -1,6 +1,6 @@
 cask "bright-sync" do
-  version "0.6.0"
-  sha256 "f035d069a6413cc035fe656653ce33d48352ee1a9e99bab9abf3f09c2d1c72cd"
+  version "1.0.0"
+  sha256 "9992734528c37dbf56afd3dea7212e91aab784a27bdb08b6c33ead0060583e2a"
 
   url "https://github.com/pszypowicz/BrightSync/releases/download/v#{version}/BrightSync-#{version}.zip"
   name "BrightSync"
@@ -13,7 +13,7 @@ cask "bright-sync" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "BrightSync.app"
   # The app's own executable doubles as the `brightsync` CLI (--list,
