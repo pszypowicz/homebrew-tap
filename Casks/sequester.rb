@@ -1,6 +1,6 @@
 cask "sequester" do
-  version "1.0.0"
-  sha256 "61db4e4fb4d19692d1ff86ef63bd4b71eabf57aaebf9ed800155409045953ca7"
+  version "1.0.1"
+  sha256 "75048d85c59564a3ecea78ec4fb7f281782a0501f8d23fdff628932a0ecd8532"
 
   url "https://github.com/pszypowicz/sequester/releases/download/v#{version}/Sequester.zip"
   name "Sequester"
