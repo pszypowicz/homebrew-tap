@@ -1,9 +1,9 @@
 class TmuxGestures < Formula
   desc "Tmux fork with trackpad gesture reporting (DEC 2035)"
   homepage "https://github.com/pszypowicz/tmux"
-  url "https://github.com/pszypowicz/tmux/archive/refs/tags/v3.8-gestures.3.tar.gz"
-  version "3.8-gestures.3"
-  sha256 "dc9f5edd405a4d410808c781a6426a98d94a567a42eab936f0e546d930eadd9a"
+  url "https://github.com/pszypowicz/tmux/archive/refs/tags/v3.8-gestures.4.tar.gz"
+  version "3.8-gestures.4"
+  sha256 "7c988f6e2fd5901b3dc1e9ce60f1b5a478a74a3d66c67c2b850cb3d452aa760d"
   license "ISC"
 
   # Decodes gesture escape sequences emitted by the ghostty-personal
@@ -12,7 +12,7 @@ class TmuxGestures < Formula
   # tap convention <upstream-anchor>-gestures.<N>, where the anchor is
   # the upstream release series and N counts builds within it. Upstream
   # letter releases bump N, because Homebrew sorts 3.8a-gestures.1 below
-  # 3.8-gestures.1. This build is based on tmux 3.8a, which tmux -V
+  # 3.8-gestures.1. This build is based on tmux 3.8b, which tmux -V
   # reports; the tap version is authoritative for upgrades.
   depends_on "autoconf" => :build
   depends_on "automake" => :build
